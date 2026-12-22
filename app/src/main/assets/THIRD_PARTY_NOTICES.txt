@@ -1,0 +1,81 @@
+ASCII Spider for Android 1.0.1
+Third-party software
+
+The Android release uses the libraries below under the Apache License, Version 2.0.
+The complete terms are in Apache-2.0.txt. The list includes all components
+resolved for releaseRuntimeClasspath. Android build tools may remove unused code.
+
+AndroidX by the Android Open Source Project and contributors
+https://android.googlesource.com/platform/frameworks/support/
+
+Material Components for Android by Google and contributors
+https://github.com/material-components/material-components-android
+
+Error Prone and Guava by Google and contributors
+https://github.com/google/error-prone
+https://github.com/google/guava
+
+Kotlin, kotlinx.coroutines and annotations by JetBrains and contributors
+https://github.com/JetBrains/kotlin
+https://github.com/Kotlin/kotlinx.coroutines
+https://github.com/JetBrains/java-annotations
+
+Resolved components by group, artifact and version
+
+androidx.activity:activity:1.8.0
+androidx.annotation:annotation-experimental:1.4.0
+androidx.annotation:annotation-jvm:1.6.0
+androidx.appcompat:appcompat-resources:1.7.0
+androidx.appcompat:appcompat:1.7.0
+androidx.arch.core:core-common:2.2.0
+androidx.arch.core:core-runtime:2.2.0
+androidx.cardview:cardview:1.0.0
+androidx.collection:collection:1.1.0
+androidx.concurrent:concurrent-futures:1.1.0
+androidx.constraintlayout:constraintlayout-solver:2.0.1
+androidx.constraintlayout:constraintlayout:2.0.1
+androidx.coordinatorlayout:coordinatorlayout:1.1.0
+androidx.core:core-ktx:1.13.0
+androidx.core:core:1.13.0
+androidx.cursoradapter:cursoradapter:1.0.0
+androidx.customview:customview:1.1.0
+androidx.documentfile:documentfile:1.0.0
+androidx.drawerlayout:drawerlayout:1.1.1
+androidx.dynamicanimation:dynamicanimation:1.0.0
+androidx.emoji2:emoji2-views-helper:1.3.0
+androidx.emoji2:emoji2:1.3.0
+androidx.fragment:fragment:1.5.4
+androidx.interpolator:interpolator:1.0.0
+androidx.legacy:legacy-support-core-utils:1.0.0
+androidx.lifecycle:lifecycle-common:2.6.2
+androidx.lifecycle:lifecycle-livedata-core:2.6.2
+androidx.lifecycle:lifecycle-livedata:2.6.2
+androidx.lifecycle:lifecycle-process:2.6.2
+androidx.lifecycle:lifecycle-runtime:2.6.2
+androidx.lifecycle:lifecycle-viewmodel-savedstate:2.6.2
+androidx.lifecycle:lifecycle-viewmodel:2.6.2
+androidx.loader:loader:1.0.0
+androidx.localbroadcastmanager:localbroadcastmanager:1.0.0
+androidx.print:print:1.0.0
+androidx.profileinstaller:profileinstaller:1.3.1
+androidx.recyclerview:recyclerview:1.1.0
+androidx.resourceinspection:resourceinspection-annotation:1.0.1
+androidx.savedstate:savedstate:1.2.1
+androidx.startup:startup-runtime:1.1.1
+androidx.tracing:tracing:1.0.0
+androidx.transition:transition:1.5.0
+androidx.vectordrawable:vectordrawable-animated:1.1.0
+androidx.vectordrawable:vectordrawable:1.1.0
+androidx.versionedparcelable:versionedparcelable:1.1.1
+androidx.viewpager2:viewpager2:1.0.0
+androidx.viewpager:viewpager:1.0.0
+com.google.android.material:material:1.12.0
+com.google.errorprone:error_prone_annotations:2.15.0
+com.google.guava:listenablefuture:1.0
+org.jetbrains.kotlin:kotlin-stdlib-common:1.8.22
+org.jetbrains.kotlin:kotlin-stdlib-jdk7:1.8.22
+org.jetbrains.kotlin:kotlin-stdlib-jdk8:1.8.22
+org.jetbrains.kotlin:kotlin-stdlib:1.8.22
+org.jetbrains.kotlinx:kotlinx-coroutines-android:1.6.4
+org.jetbrains.kotlinx:kotlinx-coroutines-core-jvm:1.6.4
+org.jetbrains:annotations:13.0

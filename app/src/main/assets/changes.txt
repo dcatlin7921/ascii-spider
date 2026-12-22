@@ -1,0 +1,15 @@
+1.0.1   Public Android release
+
+• New statistics and diagnostic exports use private cache storage. Choose a recipient in the Android share sheet to share a report.
+• Help & credits now includes the library notices and explains Android backup.
+• Installs over the signed 1.0.0 release of ASCII Spider and keeps its settings and statistics.
+
+1.0.0   First Android release
+
+• Watch the spider roam and leap by itself in Auto Hunt.
+• Drag in Stalker to lead the spider. Tap in either mode for a jump and three quick bites.
+• Adjust spider size and roaming area separately for cover and inner screens.
+• Choose colours, fur detail, motion and frame rate.
+• View and export jumps, bites and active time.
+
+ASCII Spider installs alongside the other wallpapers. This is its first release.

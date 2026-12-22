@@ -1,0 +1,19 @@
+ASCII Spider for Android
+
+Jesse C. Hale (JesseCHale) designed and developed the original ASCII Jumping Spider, 2026.
+https://github.com/JesseCHale/HaleHound-ASCII-Jumping-Spider/blob/1740d56767e6c5e5b07f1491474f8d46f11c05fa/index.html
+
+Independent Android adaptation by dcatlin7921.
+https://github.com/dcatlin7921/ascii-spider
+
+The original code and this Android adaptation are distributed under the MIT License. LICENSE.txt preserves Jesse C. Hale’s original copyright and permission notice.
+https://github.com/JesseCHale/HaleHound-ASCII-Jumping-Spider/blob/1740d56767e6c5e5b07f1491474f8d46f11c05fa/LICENSE
+
+The Android interface and renderer build on ASCII Eye and ASCII Spruce by dcatlin7921.
+https://github.com/dcatlin7921/ascii-eye
+https://github.com/dcatlin7921/ascii-spruce
+
+The original HaleHound™ name and branding belong to Jesse C. Hale. This independent adaptation is not an official release by the original author.
+https://github.com/JesseCHale/HaleHound-ASCII-Jumping-Spider/blob/1740d56767e6c5e5b07f1491474f8d46f11c05fa/TRADEMARK.md
+
+Third-party libraries retain their own licenses. See THIRD_PARTY_NOTICES.txt and Apache-2.0.txt.

@@ -1,0 +1,22 @@
+<resources>
+    <string name="app_name">ASCII Spider</string>
+    <string name="number_unit">%1$d%2$s</string>
+    <string name="effective_fps">Current limit · %1$d fps</string>
+    <string name="description">A glowing ASCII spider stalks, jumps and leaves a trail of silk.</string>
+    <color name="coal">#0B080E</color>
+    <color name="ember">#FFBD6A</color>
+    <style name="AppTheme" parent="Theme.Material3.Dark.NoActionBar">
+        <item name="android:windowBackground">@color/coal</item>
+        <item name="android:colorBackground">@color/coal</item>
+        <item name="colorPrimary">@color/ember</item>
+        <item name="colorAccent">@color/ember</item>
+        <item name="colorOnPrimary">#290D08</item>
+        <item name="colorSurface">#1D171A</item>
+        <item name="colorSurfaceContainerHigh">#302629</item>
+        <item name="colorOnSurface">#FFF5F0</item>
+        <item name="android:statusBarColor">@android:color/transparent</item>
+        <item name="android:navigationBarColor">@android:color/transparent</item>
+        <item name="android:windowLightStatusBar">false</item>
+        <item name="android:fontFamily">sans</item>
+    </style>
+</resources>

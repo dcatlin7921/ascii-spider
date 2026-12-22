@@ -1,0 +1,21 @@
+#!/usr/bin/env bash
+set -euo pipefail
+cd "$(dirname "$0")/.."
+classes=app/build/art
+src=app/src/main/java/com/dave/asciispider
+res=app/src/main/res
+mkdir -p "$classes"
+javac -d "$classes" "$src"/{Anatomy,Ground,Leg,SpiderArt,Scene,Frame}.java tools/Art.java
+java -Djava.awt.headless=true -cp "$classes" com.dave.asciispider.Art "$res/drawable-nodpi/spider_preview.png" 648 1000 2 0 1 24
+# Convert the adaptive icon's paths to standard density launcher artwork.
+{
+  echo '<svg xmlns="http://www.w3.org/2000/svg" viewBox="12 12 84 84" width="432" height="432">'
+  echo '<rect x="12" y="12" width="84" height="84" rx="20" fill="#0B080E"/>'
+  sed -n 's/android:fillColor=/fill=/g;s/android:pathData=/d=/g;/<path /p' "$res/drawable/spider.xml"
+  echo '</svg>'
+} > "$classes/spider.svg"
+for entry in mdpi:48 hdpi:72 xhdpi:96 xxhdpi:144 xxxhdpi:192; do
+  dir="$res/mipmap-${entry%:*}"
+  mkdir -p "$dir"
+  convert -background none "$classes/spider.svg" -resize "${entry#*:}" -strip -depth 8 "$dir/ic_launcher.png"
+done
